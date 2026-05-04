@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/SimasDei/AWS--101#readme",
   "dependencies": {
-    "uuid": "^7.0.2"
+    "uuid": "^14.0.0"
   }
 }
